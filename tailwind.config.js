@@ -1,12 +1,15 @@
 const defaultTheme = require('tailwindcss/defaultTheme')
 const colors = require('tailwindcss/colors')
 
+const sansStack = ['Public Sans', ...defaultTheme.fontFamily.sans].join(', ')
+const serifStack = defaultTheme.fontFamily.serif.join(', ')
+
 module.exports = {
   // darkMode: 'class',
   theme: {
     fontFamily: {
-      sans: ['Public Sans', ...defaultTheme.fontFamily.sans],
-      serif: [...defaultTheme.fontFamily.serif]
+      sans: `var(--gh-font-body, ${sansStack})`,
+      serif: `var(--gh-font-body, ${serifStack})`
     },
     colors: {
       transparent: 'transparent',

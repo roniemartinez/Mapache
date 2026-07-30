@@ -7,10 +7,12 @@
   color: var(--gray-900)
 
 // Fonts
+%font-heading
+  font-family: var(--gh-font-heading, #{$font-sans})
 %font-sans
-  font-family: $font-sans
+  font-family: var(--gh-font-body, #{$font-sans})
 %font-serif
-  font-family: $font-serif
+  font-family: var(--gh-font-body, #{$font-serif})
 
 // LineClamp
 %line-clamp
